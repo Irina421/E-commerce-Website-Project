@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luxurious+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="faq_style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="title">
+            <h1>VS</h1>
+            <h2>Velour Studio</h2>
+        </div>
+        <div class="bttns">
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="all_products.html">All Products</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="" id="cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-img">
+            <img src="https://www.tulipnails.ca/wp-content/uploads/2021/12/inner_header_02-1024x533.jpg">
+        </div>
+        <h1>FAQ</h1>
+    </section>
+    <section class="main">
+        <details class="questions">
+            <summary>How do I find my correct nail size?</summary>
+                <p>
+                    The easiest way is to purchase our Sample Sizing Kit to test the fit on each finger. Alternatively, you can measure the widest part of your natural nail bed using a piece of clear tape and a ruler (in millimeters). Check our Sizing Guide page to match your measurements to our standard sizes (XS, S, M, L).
+                </p>
+        </details>
+        <details class="questions">
+            <summary>How long do the nails stay on?</summary>
+                <p>
+                    It all depends on your application and lifestyle!
+                </p>
+                <p>
+                    Nail Tabs: Perfect for short-term wear (1-2 days), ideal for events or a weekend out.
+                </p>
+                <p>
+                    Nail Glue: Can last anywhere from 1 to 3 weeks with proper prep. For maximum longevity, ensure your natural nails are dehydrated with alcohol and lightly buffed before applying.
+                </p>
+        </details>
+        <details class="questions">
+            <summary>Are the press-on nails reusable?</summary>
+                <p>
+                    Yes, absolutely! Our nails are handcrafted with high-quality gel, making them durable enough for multiple uses. If you use nail tabs, simply peel them off. If you use glue, we recommend using an electric file or a gentle buffing block to carefully remove any dried glue buildup from the back of the press-on before wearing them again.
+                </p>
+        </details>
+        <details class="questions">
+            <summary>Can I customize the shape or length of a design?</summary>
+                <p>
+                    We love making sets uniquely yours! Most of our designs can be customized. Simply leave a note in the "Special Instructions" box at checkout if you'd like a different shape (e.g., switching from Coffin to Almond) or a shorter length. For completely new designs, please DM us for a custom order quote.
+                </p>
+        </details>
+        <details class="questions">
+            <summary>Will press-on nails damage my natural nails?</summary>
+                <p>
+                    Not at all, as long as you follow the correct removal process. Damage usually occurs when nails are forced or "ripped" off. To remove safely, soak your hands in warm soapy water with a bit of cuticle oil for 10–15 minutes until the bond loosens naturally.
+                </p>
+        </details>
+    </section>
+
+    <section class="footer">
+        <div class="f-title">
+            <h1>VS</h1>
+            <h2>Velour Studio</h2>
+        </div>
+        <div class="f-text">
+            <h2>High-end designs. Professional quality. Ready in minutes.</h2>
+        </div>
+        <div class="socials">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-tiktok"></i>
+        </div>
+        <div class="ff-text">
+            <h2>Velour Studio</h2>
+            <h3>© All Rights Reserved</h2>
+        </div>
+    </section>
+
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <div id="side-cart" class="side-cart">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+    
+        <div id="cart-item" class="cart-item">
+        </div>
+
+        <div class="cart-footer">
+            <div class="total-container">
+                <span>Subtotal:</span>
+                <span id="cart-total">0.00 USD</span>
+            </div>
+            <button class="checkout-btn">Go to checkout</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body

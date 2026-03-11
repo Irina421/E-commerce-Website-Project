@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luxurious+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contact_style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="title">
+            <h1>VS</h1>
+            <h2>Velour Studio</h2>
+        </div>
+        <div class="bttns">
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="all_products.html">All Products</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="" id="cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-img">
+            <img src="https://www.tulipnails.ca/wp-content/uploads/2021/12/inner_header_02-1024x533.jpg">
+        </div>
+        <h1>Contact</h1>
+    </section>
+    <section class="main">
+        <div class="contacts">
+            <div class="cts">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/008/974/795/small/phone-call-icon-style-is-one-color-flat-round-symbol-black-color-rounded-corners-white-background-editable-icons-in-eps10-format-free-vector.jpg">
+                <h1>2-853-018-36-28</h1>
+            </div>
+            <div class="cts email">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFZfokCi68M-JUbHF-9BtbiBvTJwrSiYiD-Q&s">
+                <h1>velour.studio@gmail.com</h1>
+            </div>
+        </div>
+        <div class="form">
+            <h1 id="main-title">Send us a message</h1>
+            <div class="form-content">
+                <div class="fc-r1">
+                    <div class="fc-section">
+                        <h1>Name</h1>
+                        <input type="text" class="fc-input">
+                    </div>
+                    <div class="fc-section">
+                        <h1>Email</h1>
+                        <input type="email" class="fc-input">
+                    </div>
+                </div>
+                <div class="fc-r2">
+                    <div class="fc-section">
+                        <h1>Message</h1>
+                        <textarea class="fc-msg-input"></textarea>
+                    </div>
+                </div>
+                <a href="" class="hp-bttn">SEND</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="f-title">
+            <h1>VS</h1>
+            <h2>Velour Studio</h2>
+        </div>
+        <div class="f-text">
+            <h2>High-end designs. Professional quality. Ready in minutes.</h2>
+        </div>
+        <div class="socials">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-tiktok"></i>
+        </div>
+        <div class="ff-text">
+            <h2>Velour Studio</h2>
+            <h3>© All Rights Reserved</h2>
+        </div>
+    </section>
+
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <div id="side-cart" class="side-cart">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+    
+        <div id="cart-item" class="cart-item">
+        </div>
+
+        <div class="cart-footer">
+            <div class="total-container">
+                <span>Subtotal:</span>
+                <span id="cart-total">0.00 USD</span>
+            </div>
+            <button class="checkout-btn">Go to checkout</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>

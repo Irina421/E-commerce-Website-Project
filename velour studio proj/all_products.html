@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velour Studio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luxurious+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="all_products_style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="title">
+            <h1>VS</h1>
+            <h2>Velour Studio</h2>
+        </div>
+        <div class="bttns">
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="all_products.html">All Products</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="" id="cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="main">
+        <div class="product-section">
+            <div class="product">
+                <a href="sg_prod.html?produs=shortRound">
+                    <img src="https://doobysnails.com/cdn/shop/files/baby-pink-gloss-short-almondshort-almond-948435.jpg?v=1749891728">
+                    <h2>Short Round Nails</h2>
+                    <h3>15,99 USD</h3>
+                </a>
+            </div>
+            <div class="product">
+                <a href="sg_prod.html?produs=leopard">
+                    <img src="https://i.etsystatic.com/41301643/r/il/a8df49/6336405131/il_500x500.6336405131_cdo7.jpg">
+                    <h2>Leopard Print Nails</h2>
+                    <h3>18,99 USD</h3>
+                </a>
+            </div>
+            <div class="product">
+                <a href="sg_prod.html?produs=milky">
+                    <img src="https://shangmengnails.com/cdn/shop/files/Milky_White_Almond_Press_on_Nails_Medium_175c06e2-3bf4-4608-9fcf-cb4ab7deb147.jpg?v=1752486532">
+                    <h2>Milky White Nails</h2>
+                    <h3>14,99 USD</h3>
+                </a>
+            </div>
+            <div class="product">
+                <a href="sg_prod.html?produs=pink">
+                    <img src="https://www.glamnetic.com/cdn/shop/files/2024_02_SpringBloomUGC_ThinkPink.jpg?v=1762201312&width=2048">
+                    <h2>Pink Nails</h2>
+                    <h3>14,99 USD</h3>
+                </a>
+            </div>
+            <div class="product">
+                <a href="sg_prod.html?produs=nude">
+                    <img src="https://m.media-amazon.com/images/I/61RIEzyn2cL._AC_UF1000,1000_QL80_.jpg">
+                    <h2>Nude Nails</h2>
+                    <h3>15,99 USD</h3>
+                </a>
+            </div>
+            <div class="product">
+                <a href="sg_prod.html?produs=red">
+                    <img src="https://www.gosupps.com/media/catalog/product/6/1/61xEx_8U9sL.jpg">
+                    <h2>Red Nails</h2>
+                    <h3>13,99 RON</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="f-title">
+            <h1>VS</h1>
+            <h2>Velour Studio</h2>
+        </div>
+        <div class="f-text">
+            <h2>High-end designs. Professional quality. Ready in minutes.</h2>
+        </div>
+        <div class="socials">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-tiktok"></i>
+        </div>
+        <div class="ff-text">
+            <h2>Velour Studio</h2>
+            <h3>© All Rights Reserved</h2>
+        </div>
+    </section>
+
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <div id="side-cart" class="side-cart">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+    
+        <div id="cart-item" class="cart-item">
+        </div>
+
+        <div class="cart-footer">
+            <div class="total-container">
+                <span>Subtotal:</span>
+                <span id="cart-total">0.00 USD</span>
+            </div>
+            <button class="checkout-btn">Go to checkout</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
